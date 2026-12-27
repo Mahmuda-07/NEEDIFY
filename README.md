@@ -1,16 +1,47 @@
-# needify
+# Needify – Donation-Based Mobile Application
 
-A new Flutter project.
+## About the Project
+
+Needify is a donation-based mobile application developed as an academic project using Flutter and Supabase. It aims to connect people who want to donate essential items with people who need them.
+
+The application focuses on promoting community support and reducing waste by encouraging users to donate or offer essential items, such as food, clothing and medicine, at symbolic prices.
+
+## Key Features
+
+- User registration and login
+- Category-based browsing of available items
+- Uploading and managing donated items
+- Submitting requests for available items
+- Managing incoming donation requests
+- User profiles and activity history
+
+## Technologies Used
+
+- **Frontend:** Flutter, Dart
+- **Backend and Database:** Supabase
+
+## My Contributions
+
+- Developed parts of the user interface.
+- Worked on Supabase backend integration.
+- Contributed to the main page design.
+- Implemented category-based navigation.
+- Developed the donation page.
+
+## Project Type
+
+Academic Project – Undergraduate, Computer Science and Engineering.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project was developed using Flutter.
 
-A few resources to get you started if this is your first Flutter project:
+To run the project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+1. Install Flutter and set up the Flutter development environment.
+2. Clone this repository.
+3. Open the project folder in your development environment.
+4. Run `flutter pub get` to install dependencies.
+5. Run `flutter run` to launch the application on a supported device or emulator.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+For more information, visit the [Flutter documentation](https://docs.flutter.dev/).
